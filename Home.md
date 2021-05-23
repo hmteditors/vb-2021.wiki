@@ -1,6 +1,8 @@
 # Venetus B in HMT editing work
 
-## Book 3
+## Book 3 
+
+Last line: 3.461
 
 - `iliad3-msB` repo has *Iliad* lines 1-39 and 14 scholia
 
