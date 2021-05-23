@@ -13,6 +13,8 @@ Last line: 8.565
 
 ## Book 9
 
+Last line: 9.714
+
 ## Book 10
 
 - `twins10` has 10.1-10.362 and scholia
