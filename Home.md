@@ -8,7 +8,7 @@ Last line: 3.461
 
 ## Book 4
 
-- 4.1 starts on 51r
+folios 51r - 62v (all online)
 
 ## Book 8 (lacking ca. 495 lines)
 
