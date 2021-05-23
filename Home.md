@@ -9,3 +9,6 @@
 - `twins10` has 10.1-10.362 and scholia
 - `leiden2019-3` has *Iliad* lines 10.532-10.580 and scholia
 
+## Book 17
+
+- `leiden2019-4` has *Iliad* 17.151-174 and scholia
