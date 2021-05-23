@@ -20,7 +20,7 @@ Folios 103r - 104r covered
 
 Last line: 9.714
 
-Folios - 129r
+Folios 114v - 129r
 
 - `twins-alpha` has complete draft
 
