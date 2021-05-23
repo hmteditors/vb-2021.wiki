@@ -44,7 +44,7 @@ Last line: 17.761
 
 
 
-## Book 23
+## Book 23 (lacking ca. 700 lines)
 
 Last line: 23.888
 
