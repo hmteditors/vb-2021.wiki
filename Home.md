@@ -58,4 +58,8 @@ Last line: 17.761
 
 Last line: 23.888
 
+303r-306v covered
+
+folios 303r - 
+
 - `iliad23-2020` has 23.1-23.180 and scholia
