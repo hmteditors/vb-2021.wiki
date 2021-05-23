@@ -9,6 +9,8 @@ Last line: 3.461
 
 ## Book 8
 
+Last line: 8.565
+
 ## Book 9
 
 ## Book 10
