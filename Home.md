@@ -20,7 +20,7 @@ Last line: 9.714
 
 - `twins-alpha` has complete draft
 
-## Book 10
+## Book 10 (LACKING ca. 120 lines)
 
 
 
