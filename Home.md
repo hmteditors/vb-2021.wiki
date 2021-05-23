@@ -6,6 +6,9 @@ Last line: 3.461
 
 - `iliad3-msB` repo has *Iliad* lines 1-39 and 14 scholia
 
+## Book 4
+
+- 4.1 starts on 51r
 
 ## Book 8 (lacking ca. 495 lines)
 
