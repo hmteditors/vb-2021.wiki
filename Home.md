@@ -11,6 +11,9 @@ Last line: 3.461
 
 Last line: 8.565
 
+
+- `iliad8-2018` has *Iliad* 8.1-8.70 and scholia
+
 ## Book 9
 
 Last line: 9.714
