@@ -26,7 +26,7 @@ Last line: 9.714
 
 Last line: 10.579
 
-- `leiden2019a has Iliad 10.435-10.382 and scholia
+- `leiden2019a` has Iliad 10.435-10.382 and scholia
 - `twins10` has 10.1-10.362 and scholia
 - `leiden2019-2` has Iliad 10.483-10.530 and scholia
 - `leiden2019-3` has *Iliad* lines 10.532-10.580 and scholia
