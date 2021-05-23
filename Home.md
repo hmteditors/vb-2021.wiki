@@ -38,6 +38,8 @@ Last line: 10.579
 
 Last line: 17.761
 
+folios 129r - 
+
 - `chs2019-A` has 17.1-17.7 and scholia;
 - `chs2019-B` has *Iliad* 17.8-17.31 and scholia
 - `chs2019-C` has *Iliad* 17.56-17.102 and scholia
