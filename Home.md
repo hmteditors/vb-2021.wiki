@@ -32,7 +32,7 @@ Last line: 10.579
 - `leiden2019-2` has Iliad 10.483-10.530 and scholia
 - `leiden2019-3` has *Iliad* lines 10.532-10.580 and scholia
 
-## Book 17
+## Book 17 (lacking ca. 630 lines)
 
 Last line: 17.761
 
