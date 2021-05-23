@@ -20,6 +20,8 @@ Folios 103r - 104r covered
 
 Last line: 9.714
 
+Folios - 129r
+
 - `twins-alpha` has complete draft
 
 ## Book 10 (lacking ca. 120 lines)
@@ -27,6 +29,9 @@ Last line: 9.714
 
 
 Last line: 10.579
+
+
+folios 129r - 
 
 
 - `twins10` has 10.1-10.362 and scholia
@@ -38,7 +43,6 @@ Last line: 10.579
 
 Last line: 17.761
 
-folios 129r - 
 
 - `chs2019-A` has 17.1-17.7 and scholia;
 - `chs2019-B` has *Iliad* 17.8-17.31 and scholia
