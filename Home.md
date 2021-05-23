@@ -17,11 +17,15 @@ Last line: 9.714
 
 ## Book 10
 
+
+
 Last line: 10.579
 
 - `twins10` has 10.1-10.362 and scholia
 - `leiden2019-3` has *Iliad* lines 10.532-10.580 and scholia
 
 ## Book 17
+
+Last line: 17.761
 
 - `leiden2019-4` has *Iliad* 17.151-174 and scholia
