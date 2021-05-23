@@ -4,6 +4,11 @@
 
 - `iliad3-msB` repo has *Iliad* lines 1-39 and 14 scholia
 
+
+## Book 8
+
+## Book 9
+
 ## Book 10
 
 - `twins10` has 10.1-10.362 and scholia
