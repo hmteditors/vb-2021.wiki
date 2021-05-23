@@ -60,6 +60,8 @@ Last line: 23.888
 
 303r-306v covered
 
-folios 303r - 
+folios 303r - 322r
+
+Lacking bifolio images for 307v-308r, 309v-310r, 310v-311r, 311v-312r, 312v-313r, 313v-314r, 315v-316r
 
 - `iliad23-2020` has 23.1-23.180 and scholia
